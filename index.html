@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>M K Kifayat | Official Website</title>
+
+<meta name="description" content="Official website of M K Kifayat. Explore CyberSentinel, SeriousStyle and technology projects.">
+
+<meta name="author" content="M K Kifayat">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    background: rgba(0,0,0,0.9);
+    border-bottom: 1px solid #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #aaa;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #aaa;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 50px;
+    background: radial-gradient(circle, #181818 0%, #000 65%);
+}
+
+.hero h1 {
+    font-size: clamp(42px, 9vw, 85px);
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #888;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    border: 1px solid #777;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+    box-shadow: 0 0 25px #555;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #bbb;
+    font-size: 18px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #101010;
+    border: 1px solid #292929;
+    padding: 35px 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #888;
+    box-shadow: 0 10px 35px rgba(255,255,255,0.06);
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #777;
+    padding-bottom: 4px;
+}
+
+.contact {
+    text-align: center;
+    background: #080808;
+}
+
+.contact p {
+    color: #aaa;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #222;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">M K <span>KIFAYAT</span></div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>M K <span>KIFAYAT</span></h1>
+    <p>Independent Project Creator | Technology Enthusiast</p>
+    <p>Exploring technology, building projects and creating new possibilities.</p>
+    <a href="#projects" class="btn">Explore My Work</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            Welcome to my official website.
+            I am M K Kifayat, interested in technology,
+            digital projects and creative problem-solving.
+            This website is my online space to showcase
+            my projects, ideas and work.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>CyberSentinel</h3>
+            <p>
+                A technology project focused on
+                cybersecurity tools and exploration.
+            </p>
+            <a href="https://github.com/Mkkifayat/cybersentinel-tool" target="_blank">
+                Explore Project →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>SeriousStyle</h3>
+            <p>
+                An online footwear store project
+                created for a digital shopping experience.
+            </p>
+            <a href="https://mkkifayat.github.io/seriousstyle/" target="_blank">
+                Visit Website →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>GitHub</h3>
+            <p>
+                Explore my public repositories,
+                projects and development work.
+            </p>
+            <a href="https://github.com/Mkkifayat" target="_blank">
+                Visit GitHub →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Connect With Me</h2>
+    <p>Explore my work and connect through GitHub.</p>
+    <a class="btn" href="https://github.com/Mkkifayat" target="_blank">
+        Connect on GitHub
+    </a>
+</section>
+
+<footer>
+    © 2026 M K Kifayat. All Rights Reserved.
+</footer>
+
+</body>
+</html>
